@@ -20,7 +20,7 @@
 <a id="pau"></a>
 ## 最小頂点被覆のpre-assignment（PAU-VC）
 
-解集合は元のグラフの最小頂点被覆です。INCLUDEは含める指定、EXCLUDEは含めない指定、MIXEDは両方です。平面・最大次数3の結果と、平面・二部・最大次数3の結果を分けます。後者を三モデルすべての結果として扱いません。
+解集合は元のグラフの最小頂点被覆です。INCLUDEは含める指定、EXCLUDEは含めない指定、MIXEDは両方です。平面・最大次数3の結果と、平面・二部・最大次数3の結果を分けます。後者を三モデルすべての結果として扱いません。[INCLUDEと頂点削除の関係](MODELS.ja.md#pau-vc-deletion)も参照してください。
 
 ### 困難性
 
@@ -30,6 +30,7 @@
 | VC-H2 | 平面グラフかつ最大次数3以下 | 三モデルすべて・目標解を選択 | Σ₂^P完全 | [Takashi Horiyama, Fumiya Sakamoto, Kazuhisa Seto, Ryu Suzuki (FCT 2025)](SOURCES.md#p9), abstract | A |
 | VC-H3 | 二部グラフ | 三モデルすべて・目標解を選択 | NP完全 | [Takashi Horiyama, Yasuaki Kobayashi, Hirotaka Ono, Kazuhisa Seto, Ryu Suzuki (2024)](SOURCES.md#p1), Ths. 13–14 | S |
 | VC-H4 | 平面かつ二部、最大次数3以下 | 一次要旨で定義されたMIXED | NP完全 | [Takashi Horiyama, Kazuhisa Seto, Ryu Suzuki (2025)](SOURCES.md#p11), abstract | A |
+| VC-H5 | 平面グラフかつ最大次数5以下 | INCLUDE・目標解を選択 | Σ₂^P完全 | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 6; arXiv v2 Th. 7 | S |
 
 ### アルゴリズム
 
@@ -54,23 +55,23 @@
 <a id="mu"></a>
 ## 頂点削除による最小頂点被覆の一意化（MU-VC）
 
-k頂点以下を削除し、残ったグラフの最小被覆を一意にします。元の最適値の保存は要求しません。平面・最大次数5の定理は、PAUの平面・最大次数3の定理とは別問題です。幅表現を入力とする計算量と、分解を求める処理も区別します。
+k頂点以下を削除し、残ったグラフの最小被覆を一意にします。元の最適値の保存は要求しません。同論文は平面・最大次数5以下でのINCLUDE PAU-VCの困難性も示しています（VC-H5）。削除集合がINCLUDEにも使える条件は[モデル解説](MODELS.ja.md#pau-vc-deletion)を参照してください。幅表現を入力とする計算量と、分解を求める処理も区別します。
 
 ### 困難性
 
 | ID | 入力・同時に課す制限 | 指定モデル・目標解 | 結果 | 出典（全著者・年）と定理位置 | 確認 |
 |---|---|---|---|---|---|
-| MU-H1 | 平面グラフかつ最大次数5以下 | 頂点削除・元の最適値の保存を要求しない | Σ₂^P完全 | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), Th. 7 | S |
+| MU-H1 | 平面グラフかつ最大次数5以下 | 頂点削除・元の最適値の保存を要求しない | Σ₂^P完全 | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 6; arXiv v2 Th. 7 | S |
 
 ### アルゴリズム
 
 | ID | 入力・同時に課す制限 | 指定モデル・目標解 | 結果 | 出典（全著者・年）と定理位置 | 確認 |
 |---|---|---|---|---|---|
-| MU-A1 | 木 | 頂点削除 | O(n) | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), Th. 2 | S |
-| MU-A2 | treewidth w | 頂点削除 | XP：n^{O(2^w)} | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), Th. 3 | S |
-| MU-A3 | treewidth wと最大次数Δ | 頂点削除 | FPT：Δ^{O(2^w)}n（分解上のDP） | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), Th. 4 | S |
-| MU-A4 | clique-width d-expressionを入力 | 頂点削除 | XP：n^{O(2^d)} | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), Th. 5; proof | S |
-| MU-A5 | 幅dの表現と削除予算k | 頂点削除 | FPT：k^{O(2^d)}n。k=0は別処理 | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), Th. 6; proof | S |
+| MU-A1 | 木 | 頂点削除 | O(n) | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 1; arXiv v2 Th. 2 | S |
+| MU-A2 | treewidth w | 頂点削除 | XP：n^{O(2^w)} | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 2; arXiv v2 Th. 3 | S |
+| MU-A3 | treewidth wと最大次数Δ | 頂点削除 | FPT：Δ^{O(2^w)}n（分解上のDP） | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 3; arXiv v2 Th. 4 | S |
+| MU-A4 | clique-width d-expressionを入力 | 頂点削除 | XP：n^{O(2^d)} | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 4; arXiv v2 Th. 5 | S |
+| MU-A5 | 幅dの表現と削除予算k | 頂点削除 | FPT：k^{O(2^d)}n。k=0は別処理 | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 5; arXiv v2 Th. 6 | S |
 
 <a id="matching"></a>
 ## 完全マッチング
@@ -126,10 +127,11 @@ forcingは目標マッチングの辺を含め、anti-forcingは目標外の辺�
 | SAT-H7 | positive planar 1-in-3SAT | FCP・変数値の指定と目標解を選択 | Σ₂^P完全 | [Atsuki Nagao, Mei Sekiguchi (2026)](SOURCES.md#p7), §5.3, Example A | S |
 | SAT-H8 | 1-in-3SAT+：各節がちょうど3リテラル | FCP。+は節長を表し、positiveの意味ではない | Σ₂^P完全 | [Atsuki Nagao, Mei Sekiguchi (2026)](SOURCES.md#p7), §5.3, Example B | S |
 
-### 指定変数集合が入力の一意拡張（関連問題）
+### 指定変数集合が入力の一意拡張（UQ・NAE）
 
 | ID | 入力・同時に課す制限 | 指定モデル・目標解 | 結果 | 出典（全著者・年）と定理位置 | 確認 |
 |---|---|---|---|---|---|
+| UQ-H1 | 原論文の式の平面性を満たすPlanar 1-in-3 SAT | 入力で与えられた分割X,Yに対し、Xの値を選んでYへの充足拡張を一意にする | Σ₂^P完全 | [Erik D. Demaine, Fermi Ma, Ariel Schvartzman, Erik Waingarten, Scott Aaronson (2018)](SOURCES.md#p4), Lemma 8 (hardness); membership by guessing X and one extension, then ruling out all others | S |
 | NAE-H1 | Boolean定数付きNAE-3SAT。平面性・出現回数制限なし | 変数分割X,Yは入力。Xの値を選び、Yへの拡張を一意にする | Σ₂^P困難 | [Ivan Tadeu Ferreira Antunes Filho (2019)](SOURCES.md#p16), §3.10, Th. 3.10.1 | S |
 | NAE-H2 | 定数なしNAE-3SAT。節内の変数重複を許す | ∃X ∃!Y。Xは入力で固定され、予算内で指定集合を選ぶFCPとは別 | Σ₂^P完全（一覧表）。定理本文は困難性を証明 | [Ivan Tadeu Ferreira Antunes Filho (2019)](SOURCES.md#p16), §3.10, Th. 3.10.2; survey table §2.1 | S |
 

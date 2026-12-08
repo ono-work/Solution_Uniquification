@@ -9,7 +9,8 @@
 |---|---|---|---|---|
 | [VC-H2](RESULTS.ja.md#pau) | PAU-VC, INCLUDE / EXCLUDE / MIXED | 平面・Δ≤3 | Σ₂^P-complete | [Takashi Horiyama, Fumiya Sakamoto, Kazuhisa Seto, Ryu Suzuki (FCT 2025)](SOURCES.md#p9) |
 | [VC-H4](RESULTS.ja.md#pau) | PAU-VC, MIXED | 平面かつ二部・Δ≤3 | NP-complete | [Takashi Horiyama, Kazuhisa Seto, Ryu Suzuki (2025)](SOURCES.md#p11) |
-| [MU-H1](RESULTS.ja.md#mu) | MU-VC・頂点削除 | 平面・Δ≤5 | Σ₂^P-complete | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6) |
+| [VC-H5](RESULTS.ja.md#pau) | PAU-VC, INCLUDE | 平面・Δ≤5 | Σ₂^P-complete | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 6 |
+| [MU-H1](RESULTS.ja.md#mu) | MU-VC・頂点削除 | 平面・Δ≤5 | Σ₂^P-complete | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 6 |
 | [PM-H1–H4](RESULTS.ja.md#matching) | 完全マッチング・四変種 | 二部・Δ≤3。平面性の保証なし | NP-complete | [Ryoma Aoshima, Takashi Horiyama, Atsuki Nagao, Fumiya Sakamoto, Hibiki Sato, Kazuhisa Seto, Karin Umebayashi (2026, arXiv)](SOURCES.md#p14)。PM-H1の原出典は [Peter Adams, Mohammad Mahdian, Ebadollah S. Mahmoodian (2004)](SOURCES.md#p2) |
 | [SAT-H3](RESULTS.ja.md#sat) | FCP planar 3SAT | 引用論文で定義する式の平面性。出現回数制限は未記録 | Σ₂^P-complete | [Erik D. Demaine, Fermi Ma, Ariel Schvartzman, Erik Waingarten, Scott Aaronson (2018)](SOURCES.md#p4) |
 | [SAT-H4](RESULTS.ja.md#sat) | FCP planar 1-in-3SAT | 引用論文で定義する式の平面性 | Σ₂^P-complete | [Erik D. Demaine, Fermi Ma, Ariel Schvartzman, Erik Waingarten, Scott Aaronson (2018)](SOURCES.md#p4) |
@@ -22,6 +23,7 @@
 
 | 出典 | 帰着 | 予算・保存性 | 適用時の境界 |
 |---|---|---|---|
+| [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 6 | UQ Planar 1-in-3 SAT → MU-VC | 削除予算は入力で指定された存在変数の個数。出力は平面・最大次数5 | 帰着元は変数分割が入力の一意拡張。指定位置を選ぶFCPとは別。INCLUDEの困難性は同じ定理で構成を修正 |
 | [Ryoma Aoshima, Takashi Horiyama, Atsuki Nagao, Fumiya Sakamoto, Hibiki Sato, Kazuhisa Seto, Karin Umebayashi (2026, arXiv)](SOURCES.md#p14), Ths. 1–2; Lemma 6 | matching forcing→anti-forcing（目標入力同士・目標選択同士） | 各辺を3辺の道へ置換。同じk・完全マッチングの全単射・二部性とΔ≥2を保存 | 細分は平面性も保存するが、帰着元の困難例が平面とは示されていない |
 | [Ryoma Aoshima, Takashi Horiyama, Atsuki Nagao, Fumiya Sakamoto, Hibiki Sato, Kazuhisa Seto, Karin Umebayashi (2026, arXiv)](SOURCES.md#p14), Lemma 10 | 目標選択matching forcing・次数5→次数3 | 線形サイズの頂点ガジェット・同じk | 二部での困難性。平面性を追加しない |
 | [Tatsuya Gima, Andreas Grigorjew, Yasuaki Kobayashi, Michael Lampis, Yiren Lu, Valia Mitsou, Edouard Nemery, Yuto Okada, Yota Otachi, Takumi Sato (2026, arXiv v4)](SOURCES.md#p10), Th. 4 | Multicolored Biclique→目標選択最短路anti-forcing | 元の各部の大きさN・パラメータqに対しK=2q(N−1)、d=6q−1。重みなし無向 | 多数の迂回路。平面・最大次数の保証は未記録 |

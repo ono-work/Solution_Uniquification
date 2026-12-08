@@ -116,6 +116,34 @@
       "parameter": null
     },
     {
+      "id": "VC-H5",
+      "family": "pau",
+      "group": "hard",
+      "domain": {
+        "en": "Planar graphs, Δ ≤ 5",
+        "ja": "平面グラフかつ最大次数5以下"
+      },
+      "model": {
+        "en": "INCLUDE; target selectable",
+        "ja": "INCLUDE・目標解を選択"
+      },
+      "result": {
+        "en": "Σ₂^P-complete",
+        "ja": "Σ₂^P完全"
+      },
+      "source": "P6",
+      "locator": "AAAI Th. 6; arXiv v2 Th. 7",
+      "evidence": "S",
+      "planar": true,
+      "bipartite": null,
+      "max_degree": 5,
+      "regular_degree": null,
+      "direction": "undirected",
+      "weights": "unit",
+      "target": "selectable",
+      "parameter": null
+    },
+    {
       "id": "VC-A1",
       "family": "pau",
       "group": "algorithm",
@@ -412,7 +440,7 @@
         "ja": "Σ₂^P完全"
       },
       "source": "P6",
-      "locator": "Th. 7",
+      "locator": "AAAI Th. 6; arXiv v2 Th. 7",
       "evidence": "S",
       "planar": true,
       "bipartite": null,
@@ -440,7 +468,7 @@
         "ja": "O(n)"
       },
       "source": "P6",
-      "locator": "Th. 2",
+      "locator": "AAAI Th. 1; arXiv v2 Th. 2",
       "evidence": "S",
       "planar": true,
       "bipartite": true,
@@ -468,7 +496,7 @@
         "ja": "XP：n^{O(2^w)}"
       },
       "source": "P6",
-      "locator": "Th. 3",
+      "locator": "AAAI Th. 2; arXiv v2 Th. 3",
       "evidence": "S",
       "planar": null,
       "bipartite": null,
@@ -496,7 +524,7 @@
         "ja": "FPT：Δ^{O(2^w)}n（分解上のDP）"
       },
       "source": "P6",
-      "locator": "Th. 4",
+      "locator": "AAAI Th. 3; arXiv v2 Th. 4",
       "evidence": "S",
       "planar": null,
       "bipartite": null,
@@ -524,7 +552,7 @@
         "ja": "XP：n^{O(2^d)}"
       },
       "source": "P6",
-      "locator": "Th. 5; proof",
+      "locator": "AAAI Th. 4; arXiv v2 Th. 5",
       "evidence": "S",
       "planar": null,
       "bipartite": null,
@@ -552,7 +580,7 @@
         "ja": "FPT：k^{O(2^d)}n。k=0は別処理"
       },
       "source": "P6",
-      "locator": "Th. 6; proof",
+      "locator": "AAAI Th. 5; arXiv v2 Th. 6",
       "evidence": "S",
       "planar": null,
       "bipartite": null,
@@ -975,6 +1003,34 @@
       "locator": "Th. 18",
       "evidence": "S",
       "planar": null,
+      "bipartite": null,
+      "max_degree": null,
+      "regular_degree": null,
+      "direction": null,
+      "weights": null,
+      "target": "selectable",
+      "parameter": null
+    },
+    {
+      "id": "UQ-H1",
+      "family": "sat",
+      "group": "unique-extension",
+      "domain": {
+        "en": "Planar 1-in-3 SAT in the paper’s formula-planarity model",
+        "ja": "原論文の式の平面性を満たすPlanar 1-in-3 SAT"
+      },
+      "model": {
+        "en": "Input partition X,Y; choose values of X so there is exactly one satisfying extension to Y",
+        "ja": "入力で与えられた分割X,Yに対し、Xの値を選んでYへの充足拡張を一意にする"
+      },
+      "result": {
+        "en": "Σ₂^P-complete",
+        "ja": "Σ₂^P完全"
+      },
+      "source": "P4",
+      "locator": "Lemma 8 (hardness); membership by guessing X and one extension, then ruling out all others",
+      "evidence": "S",
+      "planar": true,
       "bipartite": null,
       "max_degree": null,
       "regular_degree": null,

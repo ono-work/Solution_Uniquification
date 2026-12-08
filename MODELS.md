@@ -39,6 +39,7 @@ Example: in the path a-b-c, the unique original minimum cover is {b}. Requiring 
 
 For a minimization problem write opt(I;c) for the restricted optimum. The two models coincide for a particular clue if it is feasible and opt(I;c)=opt(I). That equality must be established.
 
+<a id="pau-vc-deletion"></a>
 ## 4. Deletion versus preservation for vertex cover
 
 For an INCLUDE set A, covers containing A correspond bijectively to covers of G-A by C↦C\A. Consequently
@@ -50,7 +51,9 @@ Therefore INCLUDE succeeds among original minimum covers exactly when BOTH hold:
 1. G-A has a unique minimum vertex cover.
 2. τ(G-A)=τ(G)-|A|.
 
-Deleting vertices until the remainder has a unique minimum cover only requires the first condition. This is the distinction between the INCLUDE setting and the neighboring MU-VC model [P6](SOURCES.md#p6).
+**Relation to Modulator to Unique Minimum Vertex Cover (MU-VC).** [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, and Manolis Vasilakis (AAAI 2026)](SOURCES.md#p6) use condition 1 alone. The same set A and budget therefore give a feasible MU-VC solution whenever A is a feasible INCLUDE pre-assignment. Conversely, a feasible deletion lifts to a feasible INCLUDE pre-assignment exactly when condition 2 holds. When the equality fails, adding A back gives a unique smallest cover *among covers containing A*, of size strictly larger than τ(G). In their Figure 1, the INCLUDE optimum is 3 and the deletion of vertices 8 and 9 uses only 2 vertices. The residual unique cover has size 3, so adding back the deleted vertices gives size 5, whereas τ(G)=4.
+
+For EXCLUDE, a cover avoiding B must contain N_G(B). If B is independent and disjoint from the INCLUDE set A, the mixed specification is equivalent, among minimum covers, to including A∪N_G(B). A minimum cover containing N_G(B) cannot contain a vertex of B, since that vertex could then be removed. The costs are |A|+|B| for the clues and |A∪N_G(B)| for the corresponding vertex deletion. Thus the same-budget implication above applies directly to INCLUDE. See Observation 1 of [Horiyama, Kobayashi, Ono, Seto, and Suzuki (AAAI 2024)](SOURCES.md#p1).
 
 ## 5. Vocabulary across subjects
 

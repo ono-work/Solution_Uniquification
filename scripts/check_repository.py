@@ -24,7 +24,7 @@ for name in ("README", "MODELS", "METHODS", "RESULTS", "READING", "QUESTIONS", "
         assert (root / (name + suffix)).is_file()
 data = json.loads((root / "data/results.json").read_text())["results"]
 ids = [row["id"] for row in data]
-assert len(ids) == len(set(ids)) == 79
+assert len(ids) == len(set(ids)) == 81
 for filename in ("RESULTS.md", "RESULTS.ja.md"):
     actual = re.findall(r"^\| ([A-Z]+-[A-Z0-9]+) \|", (root / filename).read_text(), re.M)
     assert len(actual) == len(ids) and set(actual) == set(ids), filename

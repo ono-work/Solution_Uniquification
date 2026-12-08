@@ -9,7 +9,8 @@ Each row is a simultaneous restriction. Do not combine properties across rows. A
 |---|---|---|---|---|
 | [VC-H2](RESULTS.md#pau) | PAU-VC, INCLUDE / EXCLUDE / MIXED | Planar; Δ≤3 | Σ₂^P-complete | [Takashi Horiyama, Fumiya Sakamoto, Kazuhisa Seto, Ryu Suzuki (FCT 2025)](SOURCES.md#p9) |
 | [VC-H4](RESULTS.md#pau) | PAU-VC, MIXED | Planar AND bipartite; Δ≤3 | NP-complete | [Takashi Horiyama, Kazuhisa Seto, Ryu Suzuki (2025)](SOURCES.md#p11) |
-| [MU-H1](RESULTS.md#mu) | MU-VC, deletion | Planar; Δ≤5 | Σ₂^P-complete | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6) |
+| [VC-H5](RESULTS.md#pau) | PAU-VC, INCLUDE | Planar; Δ≤5 | Σ₂^P-complete | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 6 |
+| [MU-H1](RESULTS.md#mu) | MU-VC, deletion | Planar; Δ≤5 | Σ₂^P-complete | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 6 |
 | [PM-H1–H4](RESULTS.md#matching) | Perfect matching, four variants | Bipartite; Δ≤3; no planar promise | NP-complete | [Ryoma Aoshima, Takashi Horiyama, Atsuki Nagao, Fumiya Sakamoto, Hibiki Sato, Kazuhisa Seto, Karin Umebayashi (2026, arXiv)](SOURCES.md#p14). Original source for PM-H1: [Peter Adams, Mohammad Mahdian, Ebadollah S. Mahmoodian (2004)](SOURCES.md#p2) |
 | [SAT-H3](RESULTS.md#sat) | FCP planar 3SAT | Formula-planarity as defined in the cited paper; no occurrence bound recorded | Σ₂^P-complete | [Erik D. Demaine, Fermi Ma, Ariel Schvartzman, Erik Waingarten, Scott Aaronson (2018)](SOURCES.md#p4) |
 | [SAT-H4](RESULTS.md#sat) | FCP planar 1-in-3SAT | Formula-planarity as defined in the cited paper | Σ₂^P-complete | [Erik D. Demaine, Fermi Ma, Ariel Schvartzman, Erik Waingarten, Scott Aaronson (2018)](SOURCES.md#p4) |
@@ -22,6 +23,7 @@ Each row is a simultaneous restriction. Do not combine properties across rows. A
 
 | Source | Reduction | Budget / preservation | Boundary for reuse |
 |---|---|---|---|
+| [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 6 | UQ Planar 1-in-3 SAT → MU-VC | Deletion budget is the number of prescribed existential variables. Output is planar with maximum degree 5 | The source uses a supplied variable partition. The theorem obtains INCLUDE hardness by modifying the construction |
 | [Ryoma Aoshima, Takashi Horiyama, Atsuki Nagao, Fumiya Sakamoto, Hibiki Sato, Kazuhisa Seto, Karin Umebayashi (2026, arXiv)](SOURCES.md#p14), Ths. 1–2; Lemma 6 | Matching forcing → anti-forcing (given → given; selectable → selectable) | Replace each edge by a 3-edge path; same k; perfect-matching bijection; bipartiteness and Δ≥2 preserved | Subdivision also preserves planarity, but the hard source is not proved planar |
 | [Ryoma Aoshima, Takashi Horiyama, Atsuki Nagao, Fumiya Sakamoto, Hibiki Sato, Kazuhisa Seto, Karin Umebayashi (2026, arXiv)](SOURCES.md#p14), Lemma 10 | Selectable matching forcing, degree 5 → degree 3 | Linear-size vertex gadgets; same k | Bipartite hardness; do not add planarity |
 | [Tatsuya Gima, Andreas Grigorjew, Yasuaki Kobayashi, Michael Lampis, Yiren Lu, Valia Mitsou, Edouard Nemery, Yuto Okada, Yota Otachi, Takumi Sato (2026, arXiv v4)](SOURCES.md#p10), Th. 4 | Multicolored Biclique → selectable shortest-path anti-forcing | Source parts of size N, parameter q: K=2q(N−1), d=6q−1; unweighted undirected | Many bypass paths; no planar or maximum-degree bound recorded |

@@ -41,6 +41,7 @@ $$|\{S\in\operatorname{Opt}(I):A\subseteq S,\ S\cap B=\varnothing\}|=1.$$
 
 最小化問題について、制限後の最適値をopt(I;c)とすれば、その指定に対して二つのモデルが一致するには、実行可能性とopt(I;c)=opt(I)の確認が必要です。
 
+<a id="pau-vc-deletion"></a>
 ## 4. 頂点被覆：削除と最適値の保存
 
 INCLUDE集合Aを含む被覆Cと、G-Aの被覆はC↦C\Aで一対一に対応します。したがって
@@ -52,7 +53,9 @@ $$\min_{C:\ G\text{ の被覆},\ A\subseteq C}|C|=|A|+\tau(G-A).$$
 1. G-Aの最小頂点被覆が一意である。
 2. τ(G-A)=τ(G)-|A|である。
 
-頂点を削除して残りのグラフの最小被覆を一意にするだけなら、必要なのは最初の条件です。この違いが、INCLUDEと隣接するMU-VCモデル[P6](SOURCES.md#p6)を分けます。
+**頂点削除による一意化（MU-VC）との関係。** [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis（AAAI 2026）](SOURCES.md#p6) のMU-VCでは、条件1だけを要求します。したがって、INCLUDEで成功した集合Aは同じ予算でMU-VCにも使えます。逆に、削除集合AがINCLUDEにも使えるための条件が、条件2の等式です。等式が崩れると、Aを戻して得られるのは「Aを含む被覆の中で一意な最小被覆」で、その大きさは元のτ(G)を上回ります。同論文の図1では、INCLUDEの最小指定数は3ですが、MU-VCでは頂点8と9の2頂点の削除で成功します。残余グラフの一意な最小被覆は大きさ3で、削除頂点を戻すと大きさ5になります。元のτ(G)は4です。
+
+EXCLUDE集合Bを避ける被覆は、Bの近傍N_G(B)をすべて含みます。Bが独立集合でINCLUDE集合Aと素なら、元の最小被覆に対するMIXEDの指定はA∪N_G(B)の包含に対応します。N_G(B)をすべて含む最小被覆にBの頂点も入っていれば、その頂点を取り除けるからです。指定費用は|A|+|B|、対応する削除費用は|A∪N_G(B)|です。上の同一予算での含意はINCLUDEについてのものです。[堀山・小林・小野・脊戸・鈴木（AAAI 2024）](SOURCES.md#p1) のObservation 1を参照してください。
 
 ## 5. 分野ごとの用語
 

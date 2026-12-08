@@ -31,6 +31,8 @@ The core is deterministic, budgeted partial specification: defining/forcing sets
 
 The research entry point is Horiyama–Kobayashi–Ono–Seto–Suzuki's AAAI 2024 paper [P1](SOURCES.md#p1). The historical background includes matching forcing sets [P2](SOURCES.md#p2), defining sets [P3](SOURCES.md#p3), and FCP [P4](SOURCES.md#p4). This is a thematic map, not a claim that these ideas began in 2004.
 
+For vertex cover, optimum-preserving vertex deletion represents INCLUDE pre-assignment. The [model comparison](MODELS.md#pau-vc-deletion) explains its relation to Fioravantes and coauthors’ MU-VC (AAAI 2026).
+
 ## Reproduce the examples
 
 Python 3.10+; no third-party packages:

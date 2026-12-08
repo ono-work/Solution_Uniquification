@@ -64,7 +64,7 @@ DOIs: [10.4230/LIPIcs.FUN.2016.12](https://doi.org/10.4230/LIPIcs.FUN.2016.12), 
 - [Author's journal-version page](https://erikdemaine.org/papers/FewestClues_TCS/)
 - [Author-hosted manuscript](https://erikdemaine.org/papers/FewestClues_TCS/paper.pdf)
 
-Checked / 確認: definitions in §2.1, Lemmas 9–11 (planar SAT variants), Theorems 12–13 (edge triangle partitions and Latin squares), Lemmas 14–16 (individual puzzles), and Theorem 18 (2SAT) (S). The accessed author PDF is dated 18 February 2019 on its title page; the journal citation year remains 2018. Use section locators rather than silently treating all versions as identically paginated. Author order here follows the accessed manuscript; the author webpage lists Waingarten before Schvartzman.
+Checked / 確認: definitions in §2.1, Lemmas 8–11 (unique extension and FCP variants), Theorems 12–13 (edge triangle partitions and Latin squares), Lemmas 14–16 (individual puzzles), and Theorem 18 (2SAT) (S). The accessed author PDF is dated 18 February 2019 on its title page; the journal citation year remains 2018. Use section locators rather than silently treating all versions as identically paginated. Author order here follows the accessed manuscript; the author webpage lists Waingarten before Schvartzman.
 
 <a id="p5"></a>
 ## P5 — PAU and bounded clique-width
@@ -90,11 +90,11 @@ AAAI 2026, 40(17), 14217–14224.
 DOI: [10.1609/aaai.v40i17.38435](https://doi.org/10.1609/aaai.v40i17.38435).
 
 - [Publisher](https://ojs.aaai.org/index.php/AAAI/article/view/38435)
+- [AAAI 2026 proceedings PDF](https://ojs.aaai.org/index.php/AAAI/article/download/38435/42397)
 - [arXiv v2, 9 October 2026](https://arxiv.org/abs/2502.05059v2)
+- [Full-version PDF](https://arxiv.org/pdf/2502.05059)
 
-- [Full text v2](https://arxiv.org/html/2502.05059v2)
-
-Checked / 確認: full-version Theorems 2–7, treewidth and clique-width DP statements and supplied-expression conditions (S). Distinguish the 2025 first arXiv submission from the 2026 conference publication.
+Checked / 確認: proceedings definitions, Figure 1 and Theorems 1–6, and full-version Theorems 2–7 (S). In proceedings Theorem 6 (full-version Theorem 7), PAU-VC is defined with INCLUDE clues. The theorem gives hardness for both this model and MU-VC on planar graphs of maximum degree 5. The reduction starts from UQ Planar 1-in-3 SAT, as in the journal version of P4, Lemma 8. See the [English](MODELS.md#pau-vc-deletion) and [Japanese](MODELS.ja.md#pau-vc-deletion) model comparison.
 
 <a id="p7"></a>
 ## P7 — FCP transfer meta theorem

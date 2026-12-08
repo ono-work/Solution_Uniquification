@@ -20,7 +20,7 @@ Each row separates the underlying problem, allowed clues, target supplied/select
 <a id="pau"></a>
 ## Pre-assignment for minimum vertex cover (PAU-VC)
 
-Solutions are the ORIGINAL minimum covers. INCLUDE fixes membership, EXCLUDE fixes non-membership, MIXED permits both. Each row states which models are covered. Planar subcubic and planar bipartite subcubic hardness are separate theorems with different complexity and model scope.
+Solutions are the ORIGINAL minimum covers. INCLUDE fixes membership, EXCLUDE fixes non-membership, MIXED permits both. Each row states which models are covered. Planar subcubic and planar bipartite subcubic hardness are separate theorems with different complexity and model scope. For the connection between INCLUDE and vertex deletion, see the [model comparison](MODELS.md#pau-vc-deletion).
 
 ### Hardness
 
@@ -30,6 +30,7 @@ Solutions are the ORIGINAL minimum covers. INCLUDE fixes membership, EXCLUDE fix
 | VC-H2 | Planar graphs, Δ ≤ 3 | All three models; target selectable | Σ₂^P-complete | [Takashi Horiyama, Fumiya Sakamoto, Kazuhisa Seto, Ryu Suzuki (FCT 2025)](SOURCES.md#p9), abstract | A |
 | VC-H3 | Bipartite graphs | All three models; target selectable | NP-complete | [Takashi Horiyama, Yasuaki Kobayashi, Hirotaka Ono, Kazuhisa Seto, Ryu Suzuki (2024)](SOURCES.md#p1), Ths. 13–14 | S |
 | VC-H4 | Planar AND bipartite, Δ ≤ 3 | MIXED as defined in the primary abstract | NP-complete | [Takashi Horiyama, Kazuhisa Seto, Ryu Suzuki (2025)](SOURCES.md#p11), abstract | A |
+| VC-H5 | Planar graphs, Δ ≤ 5 | INCLUDE; target selectable | Σ₂^P-complete | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 6; arXiv v2 Th. 7 | S |
 
 ### Algorithms
 
@@ -54,23 +55,23 @@ Solutions are the ORIGINAL minimum covers. INCLUDE fixes membership, EXCLUDE fix
 <a id="mu"></a>
 ## Vertex deletion to unique minimum vertex cover (MU-VC)
 
-Delete at most k vertices so the remaining graph has a unique minimum cover. No equality with the original optimum is required. Thus the planar degree-5 theorem is NOT a weaker version of the PAU planar degree-3 theorem. Width-expression bounds refer to supplied expressions; constructing a decomposition is a separate step.
+Delete at most k vertices so the remaining graph has a unique minimum cover. No equality with the original optimum is required. The same theorem also covers INCLUDE PAU-VC on planar graphs with maximum degree 5 (VC-H5). The [model comparison](MODELS.md#pau-vc-deletion) gives the condition under which a deletion set is a valid INCLUDE set. Width-expression bounds refer to supplied expressions; constructing a decomposition is a separate step.
 
 ### Hardness
 
 | ID | Input / simultaneous restrictions | Model / target | Result | All authors, year / location | Evidence |
 |---|---|---|---|---|---|
-| MU-H1 | Planar graphs, Δ ≤ 5 | Vertex deletion; no original-optimum preservation | Σ₂^P-complete | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), Th. 7 | S |
+| MU-H1 | Planar graphs, Δ ≤ 5 | Vertex deletion; no original-optimum preservation | Σ₂^P-complete | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 6; arXiv v2 Th. 7 | S |
 
 ### Algorithms
 
 | ID | Input / simultaneous restrictions | Model / target | Result | All authors, year / location | Evidence |
 |---|---|---|---|---|---|
-| MU-A1 | Trees | Vertex deletion | O(n) | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), Th. 2 | S |
-| MU-A2 | Treewidth w | Vertex deletion | XP: n^{O(2^w)} | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), Th. 3 | S |
-| MU-A3 | Treewidth w AND maximum degree Δ | Vertex deletion | FPT: Δ^{O(2^w)}n (decomposition DP) | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), Th. 4 | S |
-| MU-A4 | Supplied clique-width d-expression | Vertex deletion | XP: n^{O(2^d)} | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), Th. 5; proof | S |
-| MU-A5 | Supplied d-expression AND deletion budget k | Vertex deletion | FPT: k^{O(2^d)}n; handle k=0 separately | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), Th. 6; proof | S |
+| MU-A1 | Trees | Vertex deletion | O(n) | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 1; arXiv v2 Th. 2 | S |
+| MU-A2 | Treewidth w | Vertex deletion | XP: n^{O(2^w)} | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 2; arXiv v2 Th. 3 | S |
+| MU-A3 | Treewidth w AND maximum degree Δ | Vertex deletion | FPT: Δ^{O(2^w)}n (decomposition DP) | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 3; arXiv v2 Th. 4 | S |
+| MU-A4 | Supplied clique-width d-expression | Vertex deletion | XP: n^{O(2^d)} | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 4; arXiv v2 Th. 5 | S |
+| MU-A5 | Supplied d-expression AND deletion budget k | Vertex deletion | FPT: k^{O(2^d)}n; handle k=0 separately | [Foivos Fioravantes, Dušan Knop, Nikolaos Melissinos, Michal Opler, Manolis Vasilakis (2026)](SOURCES.md#p6), AAAI Th. 5; arXiv v2 Th. 6 | S |
 
 <a id="matching"></a>
 ## Perfect matching
@@ -126,10 +127,11 @@ Clues fix variable values. Planar here refers to the formula/incidence-planarity
 | SAT-H7 | Positive planar 1-in-3SAT | FCP; choose variable-value clues and target | Σ₂^P-complete | [Atsuki Nagao, Mei Sekiguchi (2026)](SOURCES.md#p7), §5.3, Example A | S |
 | SAT-H8 | 1-in-3SAT+: exactly three literals per clause | FCP; + denotes exact clause length, NOT positivity | Σ₂^P-complete | [Atsuki Nagao, Mei Sekiguchi (2026)](SOURCES.md#p7), §5.3, Example B | S |
 
-### Prescribed variables: unique extension (related problem)
+### Prescribed variables: unique extension (UQ and NAE)
 
 | ID | Input / simultaneous restrictions | Model / target | Result | All authors, year / location | Evidence |
 |---|---|---|---|---|---|
+| UQ-H1 | Planar 1-in-3 SAT in the paper’s formula-planarity model | Input partition X,Y; choose values of X so there is exactly one satisfying extension to Y | Σ₂^P-complete | [Erik D. Demaine, Fermi Ma, Ariel Schvartzman, Erik Waingarten, Scott Aaronson (2018)](SOURCES.md#p4), Lemma 8 (hardness); membership by guessing X and one extension, then ruling out all others | S |
 | NAE-H1 | NAE-3SAT with Boolean constants; no planar/occurrence promise | Prescribed partition X,Y; choose values of X; unique extension to Y | Σ₂^P-hard | [Ivan Tadeu Ferreira Antunes Filho (2019)](SOURCES.md#p16), §3.10, Th. 3.10.1 | S |
 | NAE-H2 | NAE-3SAT without constants; repeated variables allowed | ∃X ∃!Y; X is prescribed, not a budgeted selectable clue set | Σ₂^P-complete (table); theorem proves hardness | [Ivan Tadeu Ferreira Antunes Filho (2019)](SOURCES.md#p16), §3.10, Th. 3.10.2; survey table §2.1 | S |
 
