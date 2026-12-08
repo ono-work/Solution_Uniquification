@@ -27,6 +27,16 @@ Each prompt requires a prior-work check. This repository does not assert any of 
 | Defining sets in domination / coloring / Latin squares | Separate cards are added; extend symmetry and restricted-class coverage |
 | Isolation and uniqueness recognition | Add primary sources and explain their relation without identifying them with budgeted clues |
 
+## Public presentation records
+
+| Problem | All authors and year | What the public source confirms |
+|---|---|---|
+| Pre-assignment for Exact Length Trail | Ryoma Aoshima, Fumiya Sakamoto, Kazuhisa Seto, Takashi Horiyama (2025) | Summer LA Symposium presentation, pp. 23.1–23.12. The university record lists the title and authors. [Researcher directory](https://researchers.general.hokudai.ac.jp/search/detail.html?lang=ja&systemId=2166d150bb9a827c520e17560c007669) |
+| Computational Complexity on FCP-Hamiltonian Cycle Problem | Karin Umebayashi, Atsuki Nagao (2024) | IEICE Technical Report COMP2024-12, 124(183), pp. 13–18. The public record provides bibliographic details. [IEICE](https://ken.ieice.org/ken/paper/20240905Icet/eng/) |
+| Hamiltonian cycle pre-assignment on 4-regular planar graphs | Atsuki Nagao, Karin Umebayashi (2025) | The structural restriction is in the CJCDCG³ presentation title. [Conference program](https://sokoban.cn/yang/cjcdcggg2025/accepted_talks.php) |
+
+The records identify the presentations. Their exact theorem statements, permitted clues and hardness assumptions should be checked against a public abstract or manuscript.
+
 A missing row is a coverage gap, not evidence of tractability, hardness or an open problem.
 
 ## Benchmark generation

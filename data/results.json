@@ -1,6 +1,6 @@
 {
-  "edition": "0.3",
-  "date": "2026-11-07",
+  "edition": "0.4",
+  "date": "2026-12-08",
   "restriction_semantics": "Restrictions in a single row are conjunctive. null means not recorded/asserted, NOT false or open. max_degree is an upper bound, not regularity.",
   "results": [
     {
@@ -1292,6 +1292,90 @@
       "parameter": null
     },
     {
+      "id": "PUZ-H8",
+      "family": "puzzles",
+      "group": "hard",
+      "domain": {
+        "en": "Rectangular Fill-a-Pix grid with numerical clues",
+        "ja": "数値の手がかりを持つ長方形のFill-a-Pix盤面"
+      },
+      "model": {
+        "en": "Fewest Clues Problem; target completion selected",
+        "ja": "FCP・目標完成形を選択"
+      },
+      "result": {
+        "en": "Σ₂^P-complete",
+        "ja": "Σ₂^P完全"
+      },
+      "source": "P17",
+      "locator": "abstract",
+      "evidence": "A",
+      "planar": null,
+      "bipartite": null,
+      "max_degree": null,
+      "regular_degree": null,
+      "direction": null,
+      "weights": null,
+      "target": "selectable",
+      "parameter": null
+    },
+    {
+      "id": "PUZ-H9",
+      "family": "puzzles",
+      "group": "hard",
+      "domain": {
+        "en": "Generalized Picross 3D; rectangular box of unit cubes",
+        "ja": "一般化Picross 3D・単位立方体からなる直方体"
+      },
+      "model": {
+        "en": "FCP; specify whether individual cubes remain; target selected",
+        "ja": "FCP・個々の立方体を残すか除くか指定・目標完成形を選択"
+      },
+      "result": {
+        "en": "Σ₂^P-complete",
+        "ja": "Σ₂^P完全"
+      },
+      "source": "P18",
+      "locator": "§2.2; Th. 5",
+      "evidence": "S",
+      "planar": null,
+      "bipartite": null,
+      "max_degree": null,
+      "regular_degree": null,
+      "direction": null,
+      "weights": null,
+      "target": "selectable",
+      "parameter": null
+    },
+    {
+      "id": "PUZ-H10",
+      "family": "puzzles",
+      "group": "hard",
+      "domain": {
+        "en": "Generalized Roma; grid with boxes of at most four cells",
+        "ja": "一般化Roma・高々4マスの区画に分けられた格子盤面"
+      },
+      "model": {
+        "en": "FCP; preset arrows in empty cells; target selected",
+        "ja": "FCP・空きマスの矢印を指定・目標完成形を選択"
+      },
+      "result": {
+        "en": "Σ₂^P-complete",
+        "ja": "Σ₂^P完全"
+      },
+      "source": "P19",
+      "locator": "arXiv Th. 11; proceedings abstract",
+      "evidence": "S",
+      "planar": null,
+      "bipartite": null,
+      "max_degree": null,
+      "regular_degree": null,
+      "direction": null,
+      "weights": null,
+      "target": "selectable",
+      "parameter": null
+    },
+    {
       "id": "MST-A1",
       "family": "mst",
       "group": "algorithm",
@@ -2131,5 +2215,26 @@
       "target": null,
       "parameter": null
     }
-  ]
+  ],
+  "source_years": {
+    "P1": "2024",
+    "P2": "2004",
+    "P3": "2005",
+    "P4": "2018",
+    "P5": "2026",
+    "P6": "2026",
+    "P7": "2026",
+    "P8": "2026, arXiv",
+    "P9": "FCT 2025",
+    "P10": "2026, arXiv v4",
+    "P11": "2025",
+    "P12": "2004",
+    "P13": "2017",
+    "P14": "2026, arXiv",
+    "P15": "2007",
+    "P16": "2019",
+    "P17": "2019",
+    "P18": "2018",
+    "P19": "2026"
+  }
 }

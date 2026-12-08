@@ -1,15 +1,15 @@
 # Verification record / 確認記録
 
-Edition 0.3 · 2026-11-07 · Selective working survey
+Edition 0.4 · 2026-12-08 · Selective working survey
 
 ## Scope / 対象
 
 - Seven paired English/Japanese documents, including the new reduction-source index.
-- 76 aligned result records across 11 problem families/sections, 16 source records and 17 BibTeX entries.
+- 79 aligned result records across 11 problem families/sections, 19 result sources and 23 BibTeX entries.
 - One machine-readable catalogue (`data/results.json`) generates both result pages using `scripts/build_results.py`.
 - Eight exercises with answers and a Python example enumerator remain available.
 
-英日7組、問題別11節・結果76項目、出典16件、BibTeX17件です。平面性・二部性・最大次数の同時条件、モデル、目標解、重み、パラメータを分けました。旧R01–R18は問題別IDへ置換し、分割・拡充しています。旧版はGit履歴に残ります。
+英日7組、問題別11節・結果79項目、結果の出典19件、BibTeX23件です。平面性・二部性・最大次数の同時条件、モデル、目標解、重み、パラメータを分けました。旧R01–R18は問題別IDへ置換し、分割・拡充しています。旧版はGit履歴に残ります。
 
 ## Mathematical checks / 数学的な確認
 
@@ -35,7 +35,7 @@ python3 scripts/build_results.py
 python3 scripts/check_repository.py
 ```
 
-The checker validates local documentation links, explicit source anchors, seven language pairs, all 76 result IDs against the shared data, unique bibliography keys, and critical structural restrictions. The result pages are generated reproducibly from the same data. The result IDs and evidence labels were aligned between languages. It does not automatically prove translations equivalent or external URLs permanently reachable.
+The checker validates local documentation links, explicit source anchors, seven language pairs, all 79 result IDs against the shared data, unique bibliography keys, and critical structural restrictions. The result pages are generated reproducibly from the same data. The result IDs and evidence labels were aligned between languages. It does not automatically prove translations equivalent or external URLs permanently reachable.
 
 参照先の版、公刊年と投稿年、モデル制限を点検しました。幅表現が与えられる場合の計算時間と、clique-widthによるFPTという主張を区別しています。一般化されたパズルを、固定サイズのパズルと混同しない表記にしています。
 
@@ -48,6 +48,12 @@ The reductions and algorithms in the cited papers have not been independently re
 This edition was prepared and checked by the same assistant; no independent reviewer or human approval is claimed. No unpublished research, account information or authentication material is part of the repository.
 
 この版は同じ作成者による確認であり、独立した査読や人間による承認を意味しません。未公開研究・アカウント情報・認証情報は含めません。文献上の問いと、この資料が未調査の事項を区別します。
+
+## Edition 0.4 / 第0.4版
+
+The result tables and reduction index display all authors and the year for the cited version. Fill-a-Pix was checked at abstract level (P17); Picross 3D and Roma were checked in full text (P18–P19). The WALCOM version and arXiv v4 of the MST/shortest-path paper have distinct author lists. The result rows continue to cite v4.
+
+結果表と帰着元索引の出典欄は，参照版の全著者名と年を表示します。Fill-a-Pixは一次要旨，Picross 3DとRomaは本文で定理を確認しました。発表記録のみ確認した文献は，調査欄に掲載しています。
 
 ## Updating / 更新時
 

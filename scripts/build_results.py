@@ -1,5 +1,6 @@
 from pathlib import Path
 import json
+import re
 r=Path(__file__).resolve().parents[1]
 sections=[
 ('pau','Pre-assignment for minimum vertex cover (PAU-VC)','最小頂点被覆のpre-assignment（PAU-VC）',
@@ -37,10 +38,25 @@ sections=[
  'グラフクラスの定理ではなく、モデル間の移送定理です。parsimoniousであるだけでは不十分で、指定座標の整列条件など正式な仮定の確認が必要です。最終版本文のTheorem 4と適用チェックリストを確認しています。')]
 # Save the reproducible renderer in the repository, with only public survey content.
 header={
-'en':'# Results by problem and input restriction\n[日本語](RESULTS.ja.md) · [Home](README.md) · [Reduction-source index](REDUCTIONS.md)\n\nEdition 0.3 · 2026-11-07. **Read each row as one conjunction of hypotheses.** Planar + bipartite + Δ≤3 is stronger than any one condition alone; conditions from different rows cannot be combined. Δ is maximum degree, not regularity. Missing restrictions mean **not recorded**, not an open problem.\n\nEach row separates the underlying problem, allowed clues, target supplied/selected, structural input restrictions, and parameter. S: statement checked in full text; A: primary abstract only; H: reported through another paper; D: elementary consequence explained here. These are access levels, not independent proof certification. [Sources and versions](SOURCES.md). n=|V|, m=|E|, τ is the original vertex-cover number; O* suppresses polynomial factors.\n\n',
-'ja':'# 問題別・入力制限別の結果\n[English](RESULTS.md) · [入口](README.ja.md) · [帰着元索引](REDUCTIONS.ja.md)\n\n第0.3版 · 2026-11-07。**一行の条件は同時に満たすものとして読みます。** 平面・二部・最大次数3以下という結果と、それぞれ単独の結果を区別します。異なる行の制限を合成してはいけません。Δは最大次数であり正則性ではありません。条件の未記載は「未収録」であり「未解決」ではありません。\n\n問題、指定モデル、目標解の入力／選択、構造制限、パラメータを分けて示します。S＝本文で主張確認、A＝一次要旨のみ、H＝別論文での報告、D＝ここで説明する初等的帰結です。確認範囲は証明の独立検証を意味しません。[出典・参照版](SOURCES.md)。n=|V|、m=|E|、τは元の最小頂点被覆数、O*は多項式因子を省略します。\n\n'}
+'en':'# Results by problem and input restriction\n[日本語](RESULTS.ja.md) · [Home](README.md) · [Reduction-source index](REDUCTIONS.md)\n\nEdition 0.4 · 2026-12-08. **Read each row as one conjunction of hypotheses.** Planar + bipartite + Δ≤3 is stronger than any one condition alone; conditions from different rows cannot be combined. Δ is maximum degree, not regularity. Missing restrictions mean **not recorded**, not an open problem.\n\nEach row separates the underlying problem, allowed clues, target supplied/selected, structural input restrictions, and parameter. S: statement checked in full text; A: primary abstract only; H: reported through another paper; D: elementary consequence explained here. These are access levels, not independent proof certification. [Sources and versions](SOURCES.md). n=|V|, m=|E|, τ is the original vertex-cover number; O* suppresses polynomial factors.\n\n',
+'ja':'# 問題別・入力制限別の結果\n[English](RESULTS.md) · [入口](README.ja.md) · [帰着元索引](REDUCTIONS.ja.md)\n\n第0.4版 · 2026-12-08。**一行の条件は同時に満たすものとして読みます。** 平面・二部・最大次数3以下という結果と、それぞれ単独の結果を区別します。異なる行の制限を合成してはいけません。Δは最大次数であり正則性ではありません。条件の未記載は「未収録」であり「未解決」ではありません。\n\n問題、指定モデル、目標解の入力／選択、構造制限、パラメータを分けて示します。S＝本文で主張確認、A＝一次要旨のみ、H＝別論文での報告、D＝ここで説明する初等的帰結です。確認範囲は証明の独立検証を意味しません。[出典・参照版](SOURCES.md)。n=|V|、m=|E|、τは元の最小頂点被覆数、O*は多項式因子を省略します。\n\n'}
 groups={'unique-extension':('Prescribed variables: unique extension (related problem)','指定変数集合が入力の一意拡張（関連問題）'),'hard':('Hardness','困難性'),'algorithm':('Algorithms','アルゴリズム'),'approximation':('Approximation','近似'),'historical':('Historical bounds','歴史的結果'),'verification':('Verification','検証'),'parameterized':('Parameterized algorithms','パラメータ化アルゴリズム'),'global':('Global cuts','global cut'),'st':('s–t cuts','s–t cut'),'variable':('Input budget k','予算kが入力'),'fixed':('Fixed budget k / related verification','固定予算k・関連する検証'),'clique':('Maximum clique','最大クリーク'),'domination':('Minimum dominating set','最小支配集合'),'general':('Transfer','移送')}
-data=json.loads((r/'data/results.json').read_text())['results']
+catalogue = json.loads((r / 'data/results.json').read_text())
+data = catalogue['results']
+author_lines = dict(re.findall(
+    r'<a id="(p\d+)"></a>\n## [^\n]+\n\n([^\n]+)',
+    (r / 'SOURCES.md').read_text(),
+))
+
+def source_link(code):
+    anchor = code.lower()
+    authors = author_lines[anchor].rstrip('.')
+    year = catalogue['source_years'][code]
+    return f'[{authors} ({year})](SOURCES.md#{anchor})'
+
+def source_cell(row):
+    locator = re.sub(r'\bP\d+\b', lambda match: source_link(match[0]), row['locator'])
+    return f"{source_link(row['source'])}, {locator}"
 for lang in ('en','ja'):
  t=header[lang]+''.join(f'- [{s[1 if lang=="en" else 2]}](#{s[0]})\n' for s in sections)+'\n'
  for key,en,ja,ei,ji in sections:
@@ -48,10 +64,10 @@ for lang in ('en','ja'):
   rr=[a for a in data if a['family']==key]
   for group in dict.fromkeys(a['group'] for a in rr):
    t+='### '+groups[group][lang=='ja']+'\n\n'
-   t+=('| ID | Input / simultaneous restrictions | Model / target | Result | Source / location | Evidence |\n' if lang=='en' else '| ID | 入力・同時に課す制限 | 指定モデル・目標解 | 結果 | 出典・位置 | 確認 |\n')+'|---|---|---|---|---|---|\n'
+   t+=('| ID | Input / simultaneous restrictions | Model / target | Result | All authors, year / location | Evidence |\n' if lang=='en' else '| ID | 入力・同時に課す制限 | 指定モデル・目標解 | 結果 | 出典（全著者・年）と定理位置 | 確認 |\n')+'|---|---|---|---|---|---|\n'
    for a in rr:
     if a['group']!=group:continue
-    t+='| '+' | '.join([a['id'],a['domain'][lang],a['model'][lang],a['result'][lang],f'[{a["source"]}](SOURCES.md#{a["source"].lower()}), {a["locator"]}',a['evidence']])+' |\n'
+    t+='| '+' | '.join([a['id'],a['domain'][lang],a['model'][lang],a['result'][lang],source_cell(a),a['evidence']])+' |\n'
    t+='\n'
   if key=='sat':
    t+=('**NAE model boundary.** P16 studies a prescribed partition X,Y: ∃x ∃!y φ(x,y). This is not the FCP problem of choosing any ≤k variable positions. The constant-free reduction uses NAE(T,T,F), so distinct variables per clause are not promised. With no constants, complementing every variable preserves solutions, but fixing X can break that symmetry. Do not infer monotone, planar or bounded-occurrence hardness.\n\n' if lang=='en' else '**NAEのモデル境界。** P16は入力された変数分割X,Yに対する∃x∃!y φ(x,y)です。k個以下の指定位置も選ぶFCPとは異なります。定数なしへの帰着はNAE(T,T,F)を使うため、節内の変数が相異なるという保証はありません。定数がなければ全変数の反転で解は保たれますが、Xを固定すればその対称性を破れます。単調・平面・出現回数制限付きの困難性は導いていません。\n\n')

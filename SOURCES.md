@@ -28,7 +28,7 @@ Checked / 確認: §2.2 (models; Observation 1; Theorems 2–3), Theorem 6, Theo
 <a id="p2"></a>
 ## P2 — Matching forcing sets
 
-Peter Adams, Mohammad Mahdian, E. S. Mahmoodian.
+Peter Adams, Mohammad Mahdian, Ebadollah S. Mahmoodian.
 *On the forced matching numbers of bipartite graphs.*
 Discrete Mathematics 281(1–3), 1–12, 2004.
 DOI: [10.1016/j.disc.2002.10.002](https://doi.org/10.1016/j.disc.2002.10.002).
@@ -71,9 +71,10 @@ Checked / 確認: definitions in §2.1, Lemmas 9–11 (planar SAT variants), The
 
 Shinwoo An, Yeonsu Chang, Kyungjin Cho, O-joung Kwon, Myounghwan Lee, Eunjin Oh, Hyeonjun Shin.
 *Pre-assignment problem for unique minimum vertex cover on bounded clique-width graphs.*
-AAAI 2025 extended abstract; Theoretical Computer Science 1084, 116173, 2026.
+AAAI 2025, 26886–26894; Theoretical Computer Science 1084, 116173, 2026.
 DOI: [10.1016/j.tcs.2026.116173](https://doi.org/10.1016/j.tcs.2026.116173).
 
+- [AAAI 2025 proceedings](https://doi.org/10.1609/aaai.v39i25.34893)
 - [arXiv v3, 8 July 2026](https://arxiv.org/abs/2408.09591v3)
 - [Full text](https://arxiv.org/html/2408.09591v3)
 - [Publisher](https://www.sciencedirect.com/science/article/pii/S0304397526004020)
@@ -146,7 +147,7 @@ arXiv:2509.24309v4, 21 August 2026; first submitted 29 September 2025.
 
 - [Full text v4](https://arxiv.org/html/2509.24309v4)
 
-Checked / 確認: v4 full text, Theorems 1–8 and Corollary 1 (S). Negative weights are permitted for MST; shortest-path edge lengths are strictly positive. The parameter d is an edge count, not weighted length. It notes a preliminary WALCOM 2026 version, listed by a coauthor with four authors. The ten-author list above belongs to v4. The theorem-specific assumptions are recorded separately in RESULTS and REDUCTIONS.
+Checked / 確認: v4 full text, Theorems 1–8 and Corollary 1 (S). Negative weights are permitted for MST; shortest-path edge lengths are strictly positive. The parameter d is an edge count, not weighted length. The [WALCOM 2026 proceedings version](https://link.springer.com/chapter/10.1007/978-981-95-7127-7_25), pp. 371–385, is by Tatsuya Gima, Yasuaki Kobayashi, Yota Otachi, and Takumi Sato. The ten-author list and theorem numbers in the tables refer to arXiv v4. The theorem-specific assumptions are recorded separately in RESULTS and REDUCTIONS.
 
 <a id="p11"></a>
 ## P11 — PAU on bipartite graphs
@@ -163,7 +164,7 @@ Checked / 確認: primary abstract, published 31 October 2025 (A). It explicitly
 <a id="p12"></a>
 ## P12 — Forced matching spectrum and historical degree bounds
 
-Peyman Afshani, Hamed Hatami, E. S. Mahmoodian.
+Peyman Afshani, Hamed Hatami, Ebadollah S. Mahmoodian.
 *On the spectrum of the forced matching number of graphs.* Australasian Journal of Combinatorics 30, 147–160, 2004.
 
 - [Primary full text](https://ajc.maths.uq.edu.au/pdf/30/ajc_v30_p147.pdf)
@@ -214,9 +215,49 @@ Ivan Tadeu Ferreira Antunes Filho.
 
 Checked / 確認: §3.10, Theorems 3.10.1–3.10.2, printed pp. 35–36; completeness is also listed in the §2.1 survey table (S). This is ∃X∃!Y with a prescribed partition, not FCP with selectable clue positions. The constant-free construction permits repeated variables in a clause. No planar, monotone or bounded-occurrence restriction is claimed. The theorems state hardness; the table lists completeness, with membership following from the standard existential–universal formulation.
 
+<a id="p17"></a>
+## P17 — Fill-a-Pix
+
+Yuta Higuchi, Kei Kimura.
+*NP-Completeness of Fill-a-Pix and Σ₂^P-Completeness of Its Fewest Clues Problem.*
+IEICE Transactions on Fundamentals E102.A(11), 1490–1496, 2019.
+
+- [Publisher's record and abstract](https://www.jstage.jst.go.jp/article/transfun/E102.A/11/E102.A_1490/_article/-char/en)
+
+Checked / 確認: primary abstract confirms Σ₂^P-completeness of the FCP (A). Its parsimonious SAT reduction is reported for the base puzzle. The precise FCP reduction and clue format are left for a full-text check.
+
+<a id="p18"></a>
+## P18 — Picross 3D
+
+Kei Kimura, Takuya Kamehashi, Toshihiro Fujito.
+*The Fewest Clues Problem of Picross 3D.*
+FUN 2018, LIPIcs 100, 25:1–25:13.
+
+- [Proceedings and full text](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FUN.2018.25)
+
+Checked / 確認: §2 and Theorem 5 (S). The hardness reduction is from the FCP of positive 1-in-3 SAT.
+
+<a id="p19"></a>
+## P19 — Roma
+
+Kevin Goergen, Henning Fernau, Esther Oest, Petra Wolf.
+*All Paths Lead to Rome.*
+JCDCGGG 2022, revised proceedings LNCS 14364, 228–256, 2026 (first online 2025).
+
+- [Proceedings](https://link.springer.com/chapter/10.1007/978-3-032-00281-5_15)
+- [arXiv:2207.09439](https://arxiv.org/abs/2207.09439)
+
+Checked / 確認: arXiv Theorem 11 and its proof (S); the proceedings abstract confirms the same complexity class. The reduction uses FCP Planar 3SAT and fixes arrows in empty cells. The paper's square-board subexponential-time result concerns puzzle completion.
+
 ## Remaining leads / 今後確認する文献
 
 See [Questions](QUESTIONS.md) / [日本語](QUESTIONS.ja.md). Abstract-level entries are useful navigation, but do not substitute for checking the exact hypotheses when applying a theorem.
+
+<a id="ph-compendium"></a>
+## Background / 背景文献
+
+Marcus Schaefer and Christopher Umans. *Completeness in the Polynomial-Time Hierarchy: Part I: A Compendium.* ACM SIGACT News 33(3), 32–49 (2002). [DOI](https://doi.org/10.1145/582475.582484).
+This is a reference for problems in the polynomial hierarchy. / 多項式階層の完全問題を調べるための背景文献です。
 
 ## Citation policy / 引用方針
 
