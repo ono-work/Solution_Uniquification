@@ -704,6 +704,118 @@
       "parameter": null
     },
     {
+      "id": "PM-H5",
+      "family": "matching",
+      "group": "matching-family",
+      "domain": {
+        "en": "Connected bipartite graph admitting a perfect matching, Δ ≤ 5",
+        "ja": "完全マッチングをもつ連結二部グラフ、最大次数5以下"
+      },
+      "model": {
+        "en": "Global forcing; choose one set S of edges to query for membership in M; distinguish all perfect matchings",
+        "ja": "global forcing・所属を問う辺集合Sを一つ選び、すべての完全マッチングを識別"
+      },
+      "result": {
+        "en": "gf(G) ≤ K is Σ₂^P-complete",
+        "ja": "gf(G) ≤ K はΣ₂^P完全"
+      },
+      "source": "P21",
+      "locator": "Th. 1.1; Prop. 2.3; §§3–4",
+      "evidence": "S",
+      "planar": null,
+      "bipartite": true,
+      "max_degree": 5,
+      "regular_degree": null,
+      "direction": "undirected",
+      "weights": "unit",
+      "target": null,
+      "parameter": null
+    },
+    {
+      "id": "PM-H6",
+      "family": "matching",
+      "group": "matching-family",
+      "domain": {
+        "en": "Connected bipartite graph admitting a perfect matching, Δ ≤ 5",
+        "ja": "完全マッチングをもつ連結二部グラフ、最大次数5以下"
+      },
+      "model": {
+        "en": "Complete forcing; choose one edge set S; S ∩ M must force every perfect matching M",
+        "ja": "complete forcing・辺集合Sを一つ選び、各完全マッチングMをS ∩ Mの包含指定だけで一意に特定"
+      },
+      "result": {
+        "en": "cf(G) ≤ K is Σ₂^P-complete",
+        "ja": "cf(G) ≤ K はΣ₂^P完全"
+      },
+      "source": "P21",
+      "locator": "Th. 1.2; Prop. 2.3; §§3, 5",
+      "evidence": "S",
+      "planar": null,
+      "bipartite": true,
+      "max_degree": 5,
+      "regular_degree": null,
+      "direction": "undirected",
+      "weights": "unit",
+      "target": null,
+      "parameter": null
+    },
+    {
+      "id": "PM-H7",
+      "family": "matching",
+      "group": "matching-family",
+      "domain": {
+        "en": "Connected bipartite graph admitting a perfect matching, Δ ≤ 3",
+        "ja": "完全マッチングをもつ連結二部グラフ、最大次数3以下"
+      },
+      "model": {
+        "en": "Max-Forcing; choose a perfect matching M for which every set of fewer than K inclusion clues fails",
+        "ja": "Max-Forcing・K未満の含める指定では一意にならない完全マッチングMを選ぶ"
+      },
+      "result": {
+        "en": "F(G) ≥ K is Σ₂^P-complete",
+        "ja": "F(G) ≥ K はΣ₂^P完全"
+      },
+      "source": "P21",
+      "locator": "Th. 1.3; Prop. 2.3; §6",
+      "evidence": "S",
+      "planar": null,
+      "bipartite": true,
+      "max_degree": 3,
+      "regular_degree": null,
+      "direction": "undirected",
+      "weights": "unit",
+      "target": "selectable",
+      "parameter": null
+    },
+    {
+      "id": "PM-H8",
+      "family": "matching",
+      "group": "matching-family",
+      "domain": {
+        "en": "Connected bipartite graph admitting a perfect matching, Δ ≤ 3",
+        "ja": "完全マッチングをもつ連結二部グラフ、最大次数3以下"
+      },
+      "model": {
+        "en": "Max-Anti-Forcing; choose a perfect matching M for which every set of fewer than K exclusion clues fails",
+        "ja": "Max-Anti-Forcing・K未満の除外指定では一意にならない完全マッチングMを選ぶ"
+      },
+      "result": {
+        "en": "Af(G) ≥ K is Σ₂^P-complete",
+        "ja": "Af(G) ≥ K はΣ₂^P完全"
+      },
+      "source": "P21",
+      "locator": "Th. 1.4; Prop. 2.3; §7",
+      "evidence": "S",
+      "planar": null,
+      "bipartite": true,
+      "max_degree": 3,
+      "regular_degree": null,
+      "direction": "undirected",
+      "weights": "unit",
+      "target": "selectable",
+      "parameter": null
+    },
+    {
       "id": "PM-O1",
       "family": "matching",
       "group": "historical",
@@ -2320,6 +2432,7 @@
     "P17": "2019",
     "P18": "2018",
     "P19": "2026",
-    "P20": "2020"
+    "P20": "2020",
+    "P21": "2026, arXiv v1"
   }
 }

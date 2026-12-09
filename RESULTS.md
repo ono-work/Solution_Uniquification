@@ -76,7 +76,7 @@ Delete at most k vertices so the remaining graph has a unique minimum cover. No 
 <a id="matching"></a>
 ## Perfect matching
 
-Forcing includes edges of the target matching; anti-forcing excludes edges outside it. Given and selectable targets are different problems. The bipartite degree-3 hardness below does NOT include planarity. For a supplied matching on plane bipartite graphs, forcing is polynomial-time. P14 footnote 1 reports that the older selectable-forcing construction claimed degree 4 but actually has degree 5; use its new degree-3 theorem instead.
+Forcing fixes selected edges of a perfect matching M to present. Anti-forcing fixes selected edges outside M to absent. For a supplied M, the minimum numbers of clues are f(G,M) and af(G,M). For selectable targets, PM-H3 and PM-H4 concern the minimum over M. PM-H7 and PM-H8 concern the maximum over M. Global and complete forcing choose the query edges before M is known. PM-H1–H4 use bipartite graphs of maximum degree three. For a supplied target on plane bipartite graphs, forcing is polynomial-time. P14 footnote 1 corrects the older selectable-forcing degree bound to five.
 
 ### Hardness
 
@@ -86,6 +86,17 @@ Forcing includes edges of the target matching; anti-forcing excludes edges outsi
 | PM-H2 | Bipartite, Δ ≤ 3 | Anti-forcing; M supplied | NP-complete | [Ryoma Aoshima, Takashi Horiyama, Atsuki Nagao, Fumiya Sakamoto, Hibiki Sato, Kazuhisa Seto, Karin Umebayashi (2026, arXiv)](SOURCES.md#p14), Th. 3 | S |
 | PM-H3 | Bipartite, Δ ≤ 3 | Forcing; M selectable | NP-complete | [Ryoma Aoshima, Takashi Horiyama, Atsuki Nagao, Fumiya Sakamoto, Hibiki Sato, Kazuhisa Seto, Karin Umebayashi (2026, arXiv)](SOURCES.md#p14), Th. 4 | S |
 | PM-H4 | Bipartite, Δ ≤ 3 | Anti-forcing; M selectable | NP-complete | [Ryoma Aoshima, Takashi Horiyama, Atsuki Nagao, Fumiya Sakamoto, Hibiki Sato, Kazuhisa Seto, Karin Umebayashi (2026, arXiv)](SOURCES.md#p14), Th. 5 | S |
+
+### Hardest targets and common query sets
+
+| ID | Input / simultaneous restrictions | Model / target | Result | All authors, year / location | Evidence |
+|---|---|---|---|---|---|
+| PM-H5 | Connected bipartite graph admitting a perfect matching, Δ ≤ 5 | Global forcing; choose one set S of edges to query for membership in M; distinguish all perfect matchings | gf(G) ≤ K is Σ₂^P-complete | [Huazhong Lü, Kai Deng, Tingzeng Wu (2026, arXiv v1)](SOURCES.md#p21), Th. 1.1; Prop. 2.3; §§3–4 | S |
+| PM-H6 | Connected bipartite graph admitting a perfect matching, Δ ≤ 5 | Complete forcing; choose one edge set S; S ∩ M must force every perfect matching M | cf(G) ≤ K is Σ₂^P-complete | [Huazhong Lü, Kai Deng, Tingzeng Wu (2026, arXiv v1)](SOURCES.md#p21), Th. 1.2; Prop. 2.3; §§3, 5 | S |
+| PM-H7 | Connected bipartite graph admitting a perfect matching, Δ ≤ 3 | Max-Forcing; choose a perfect matching M for which every set of fewer than K inclusion clues fails | F(G) ≥ K is Σ₂^P-complete | [Huazhong Lü, Kai Deng, Tingzeng Wu (2026, arXiv v1)](SOURCES.md#p21), Th. 1.3; Prop. 2.3; §6 | S |
+| PM-H8 | Connected bipartite graph admitting a perfect matching, Δ ≤ 3 | Max-Anti-Forcing; choose a perfect matching M for which every set of fewer than K exclusion clues fails | Af(G) ≥ K is Σ₂^P-complete | [Huazhong Lü, Kai Deng, Tingzeng Wu (2026, arXiv v1)](SOURCES.md#p21), Th. 1.4; Prop. 2.3; §7 | S |
+
+For distinct perfect matchings M and N, global forcing needs S to meet their symmetric difference M △ N. Complete forcing needs S to meet M ∖ N for every ordered pair, so the positive answers alone identify M. Corollary 7.2 gives Π₂^P-completeness on the same classes for F(G) ≤ K, Af(G) ≤ K, gf(G) ≥ K and cf(G) ≥ K. In §8 the authors place both maximum problems in NP on planar bipartite graphs and leave the exact complexity of the four problems in that class open.
 
 ### Historical bounds
 

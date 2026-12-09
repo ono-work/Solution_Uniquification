@@ -264,6 +264,19 @@ Checked / 確認: §§2.1–2.2, Proposition 3.1 and Theorem 4.2 (pp. 674–675)
 
 §§2.1–2.2、命題3.1、定理4.2（674–675頁）を本文で確認しました（S）。P18の高さ4を高さ1に強化し、入力盤面のラインの数値ラベルも0、1、丸付き3（残る3個がちょうど2連続区間をなす）に制限します。無表示のラインも許されます。入力は盤面と予算kで、追加指定はP18と同じく立方体を残す（1）か除く（0）かの固定です。完成形は目標選択です。Σ₂^P所属は完成形が多項式時間で検証できることと定理4.1から従います。困難性は命題3.1の解の全単射を用いたFCP positive 1-in-3 SATからの帰着で、予算kを保ちます。逆方向では立方体の指定を変数ガジェット経由で元の変数の指定に戻し、指定数を増やしません。
 
+<a id="p21"></a>
+## P21 — Maximum, global and complete forcing of perfect matchings
+
+Huazhong Lü, Kai Deng, Tingzeng Wu.
+*On the Complexity of Forcing and Anti-Forcing Parameters of Graphs.* arXiv:2612.13418v1, 8 December 2026.
+
+- [Versioned record](https://arxiv.org/abs/2612.13418v1)
+- [Full text](https://arxiv.org/html/2612.13418v1)
+
+Checked / 確認 (S). Theorems 1.1–1.4, Proposition 2.3, Lemmas 6.11 and 7.1, Corollary 7.2, and §8. The first three hardness proofs start from the truth of quantified 3DNF, ∃X ∀Y ¬Ψ(X,Y), where Ψ is a 3CNF with exactly three distinct variables per clause. Global and complete forcing use different gadgets to turn a prescribed-query-set extension problem into an unconstrained choice of the query set. Max-Forcing uses P14's vertex replacement to obtain degree three, with a bijection preserving each matching's forcing number. Max-Anti-Forcing follows by replacing every edge by a three-edge path. A matching bijection identifies the new anti-forcing number with the original forcing number for every matching.
+
+定理1.1–1.4、命題2.3、補題6.11・7.1、系7.2、§8を本文で確認しました（S）。最初の三つの困難性は量化3DNFの真偽 ∃X ∀Y ¬Ψ(X,Y) から従います。Ψは3CNFで、各節の三変数は相異なります。globalとcompleteでは、既定の質問集合を拡張する問題を、それぞれ異なるガジェットで既定集合のない問題に移します。Max-ForcingではP14の頂点置換を用い、各マッチングのforcing numberを保つ全単射で最大次数を3に落とします。Max-Anti-Forcingは各辺を3辺の道に置換して得ます。全単射の下で新しいanti-forcing numberは元のforcing numberに一致します。
+
 ## Remaining leads / 今後確認する文献
 
 See [Questions](QUESTIONS.md) / [日本語](QUESTIONS.ja.md). Abstract-level entries are useful navigation, but do not substitute for checking the exact hypotheses when applying a theorem.

@@ -76,7 +76,7 @@ k頂点以下を削除し、残ったグラフの最小被覆を一意にしま�
 <a id="matching"></a>
 ## 完全マッチング
 
-forcingは目標マッチングの辺を含め、anti-forcingは目標外の辺を除外する指定です。目標入力／選択の四通りを分けます。以下の二部・最大次数3の困難性には平面性は含まれません。平面二部グラフの目標入力forcingには多項式時間の結果があります。P14脚注1は、古い目標選択forcingの構成について、原論文の次数4という記述に対し実際は次数5と指摘しています。次数3の帰着元には新しい定理を使います。
+forcingは完全マッチングMに含まれる辺を指定します。anti-forcingはMに含まれない辺を除外します。Mを固定したときの最小指定数をそれぞれf(G,M)、af(G,M)と書きます。PM-H3・H4はMについての最小値、PM-H7・H8は最大値を扱います。global forcingとcomplete forcingでは、Mを知る前に質問する辺集合を選びます。PM-H1–H4の入力は二部グラフかつ最大次数3以下です。平面埋込み付き二部グラフの目標入力forcingは多項式時間です。P14の脚注1は歴史的な目標選択forcingの構成の次数を5に訂正しています。
 
 ### 困難性
 
@@ -86,6 +86,17 @@ forcingは目標マッチングの辺を含め、anti-forcingは目標外の辺�
 | PM-H2 | 二部グラフかつ最大次数3以下 | anti-forcing・Mが入力 | NP完全 | [Ryoma Aoshima, Takashi Horiyama, Atsuki Nagao, Fumiya Sakamoto, Hibiki Sato, Kazuhisa Seto, Karin Umebayashi (2026, arXiv)](SOURCES.md#p14), Th. 3 | S |
 | PM-H3 | 二部グラフかつ最大次数3以下 | forcing・Mを選択 | NP完全 | [Ryoma Aoshima, Takashi Horiyama, Atsuki Nagao, Fumiya Sakamoto, Hibiki Sato, Kazuhisa Seto, Karin Umebayashi (2026, arXiv)](SOURCES.md#p14), Th. 4 | S |
 | PM-H4 | 二部グラフかつ最大次数3以下 | anti-forcing・Mを選択 | NP完全 | [Ryoma Aoshima, Takashi Horiyama, Atsuki Nagao, Fumiya Sakamoto, Hibiki Sato, Kazuhisa Seto, Karin Umebayashi (2026, arXiv)](SOURCES.md#p14), Th. 5 | S |
+
+### 最も一意化しにくい解と共通の質問集合
+
+| ID | 入力・同時に課す制限 | 指定モデル・目標解 | 結果 | 出典（全著者・年）と定理位置 | 確認 |
+|---|---|---|---|---|---|
+| PM-H5 | 完全マッチングをもつ連結二部グラフ、最大次数5以下 | global forcing・所属を問う辺集合Sを一つ選び、すべての完全マッチングを識別 | gf(G) ≤ K はΣ₂^P完全 | [Huazhong Lü, Kai Deng, Tingzeng Wu (2026, arXiv v1)](SOURCES.md#p21), Th. 1.1; Prop. 2.3; §§3–4 | S |
+| PM-H6 | 完全マッチングをもつ連結二部グラフ、最大次数5以下 | complete forcing・辺集合Sを一つ選び、各完全マッチングMをS ∩ Mの包含指定だけで一意に特定 | cf(G) ≤ K はΣ₂^P完全 | [Huazhong Lü, Kai Deng, Tingzeng Wu (2026, arXiv v1)](SOURCES.md#p21), Th. 1.2; Prop. 2.3; §§3, 5 | S |
+| PM-H7 | 完全マッチングをもつ連結二部グラフ、最大次数3以下 | Max-Forcing・K未満の含める指定では一意にならない完全マッチングMを選ぶ | F(G) ≥ K はΣ₂^P完全 | [Huazhong Lü, Kai Deng, Tingzeng Wu (2026, arXiv v1)](SOURCES.md#p21), Th. 1.3; Prop. 2.3; §6 | S |
+| PM-H8 | 完全マッチングをもつ連結二部グラフ、最大次数3以下 | Max-Anti-Forcing・K未満の除外指定では一意にならない完全マッチングMを選ぶ | Af(G) ≥ K はΣ₂^P完全 | [Huazhong Lü, Kai Deng, Tingzeng Wu (2026, arXiv v1)](SOURCES.md#p21), Th. 1.4; Prop. 2.3; §7 | S |
+
+異なる完全マッチングM、Nに対し、global forcingはSが対称差M △ Nと交わることを要求します。complete forcingはすべての順序付きペアについてSがM ∖ Nと交わることを要求するため、肯定の答えだけでMを特定できます。系7.2は同じ入力制限でF(G) ≤ K、Af(G) ≤ K、gf(G) ≥ K、cf(G) ≥ KがΠ₂^P完全であることを示します。§8によれば平面二部グラフでは二つの最大値問題はNPに属し、四問題の完全な計算量分類は未解決です。
 
 ### 歴史的結果
 
