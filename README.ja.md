@@ -14,7 +14,7 @@
 | [共通手法](METHODS.ja.md) | 差分集合、hitting set、一意性の検証 | [Methods](METHODS.md) |
 | [主要結果](RESULTS.ja.md) | 問題・入力制限別の結果表。出典欄に全著者名 | [Results](RESULTS.md) |
 | [帰着元索引](REDUCTIONS.ja.md) | 平面・二部・次数制限付きの困難性、予算・保存性 | [Reduction sources](REDUCTIONS.md) |
-| [読む順序・演習](READING.ja.md) | 全6回の輪講案、演習と解答 | [Reading guide](READING.md) |
+| [論文の読み方](READING.ja.md) | 初めて読む学生向けの文献と参照箇所 | [Reading guide](READING.md) |
 | [研究上の問い](QUESTIONS.ja.md) | 文献の問い、公開発表記録、未調査項目 | [Questions](QUESTIONS.md) |
 | [出典](SOURCES.md) | 書誌情報、参照版、確認の深さ | 英日共通 |
 | [確認記録](VERIFICATION.md) | 今回確認したこと・未確認のこと | 英日併記 |

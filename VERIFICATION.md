@@ -7,7 +7,7 @@ Edition 0.4 · 2026-12-08 · Selective working survey
 - Seven paired English/Japanese documents, including the new reduction-source index.
 - 82 aligned result records across 11 problem families/sections, 20 result sources and 24 BibTeX entries.
 - One machine-readable catalogue (`data/results.json`) generates both result pages using `scripts/build_results.py`.
-- Eight exercises with answers and a Python example enumerator remain available.
+- A bilingual reading guide points to specific parts of the source papers. A Python example enumerator is available.
 
 英日7組、問題別11節・結果82項目、結果の出典20件、BibTeX24件です。平面性・二部性・最大次数の同時条件、モデル、目標解、重み、パラメータを分けました。旧R01–R18は問題別IDへ置換し、分割・拡充しています。旧版はGit履歴に残ります。
 
