@@ -1380,8 +1380,8 @@
       "family": "puzzles",
       "group": "hard",
       "domain": {
-        "en": "Generalized Picross 3D; rectangular box of unit cubes",
-        "ja": "一般化Picross 3D・単位立方体からなる直方体"
+        "en": "Generalized Picross 3D; height 4 in the hardness construction",
+        "ja": "一般化Picross 3D・困難性の構成は高さ4"
       },
       "model": {
         "en": "FCP; specify whether individual cubes remain; target selected",
@@ -1392,7 +1392,35 @@
         "ja": "Σ₂^P完全"
       },
       "source": "P18",
-      "locator": "§2.2; Th. 5",
+      "locator": "§2.2; Prop. 2; Th. 5",
+      "evidence": "S",
+      "planar": null,
+      "bipartite": null,
+      "max_degree": null,
+      "regular_degree": null,
+      "direction": null,
+      "weights": null,
+      "target": "selectable",
+      "parameter": null
+    },
+    {
+      "id": "PUZ-H11",
+      "family": "puzzles",
+      "group": "hard",
+      "domain": {
+        "en": "Generalized Picross 3D; height 1; line labels 0, 1 or circled 3 (unlabeled lines allowed)",
+        "ja": "一般化Picross 3D・高さ1・ラインの数値ラベルは0、1、丸付き3のみ（無表示も可）"
+      },
+      "model": {
+        "en": "FCP; specify whether individual cubes remain; target selected",
+        "ja": "FCP・個々の立方体を残すか除くか指定・目標完成形を選択"
+      },
+      "result": {
+        "en": "Σ₂^P-complete",
+        "ja": "Σ₂^P完全"
+      },
+      "source": "P20",
+      "locator": "§2.2; Prop. 3.1; Th. 4.2 (pp. 674–675)",
       "evidence": "S",
       "planar": null,
       "bipartite": null,
@@ -2291,6 +2319,7 @@
     "P16": "2019",
     "P17": "2019",
     "P18": "2018",
-    "P19": "2026"
+    "P19": "2026",
+    "P20": "2020"
   }
 }

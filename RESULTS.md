@@ -154,7 +154,8 @@ Triangle partition means partitioning EDGES into triangles, not vertices. Its tr
 | PUZ-H6 | Partial Latin square, variable order | Additional cell entries; target selectable | Σ₂^P-complete | [Erik D. Demaine, Fermi Ma, Ariel Schvartzman, Erik Waingarten, Scott Aaronson (2018)](SOURCES.md#p4), Th. 13 | S |
 | PUZ-H7 | Generalized Minesweeper consistency | FCP; place bombs or displayed neighbor counts on undecided cells | Σ₂^P-complete | [Atsuki Nagao, Mei Sekiguchi (2026)](SOURCES.md#p7), Th. 6; Cor. 11 | S |
 | PUZ-H8 | Rectangular Fill-a-Pix grid with numerical clues | Fewest Clues Problem; target completion selected | Σ₂^P-complete | [Yuta Higuchi, Kei Kimura (2019)](SOURCES.md#p17), abstract | A |
-| PUZ-H9 | Generalized Picross 3D; rectangular box of unit cubes | FCP; specify whether individual cubes remain; target selected | Σ₂^P-complete | [Kei Kimura, Takuya Kamehashi, Toshihiro Fujito (2018)](SOURCES.md#p18), §2.2; Th. 5 | S |
+| PUZ-H9 | Generalized Picross 3D; height 4 in the hardness construction | FCP; specify whether individual cubes remain; target selected | Σ₂^P-complete | [Kei Kimura, Takuya Kamehashi, Toshihiro Fujito (2018)](SOURCES.md#p18), §2.2; Prop. 2; Th. 5 | S |
+| PUZ-H11 | Generalized Picross 3D; height 1; line labels 0, 1 or circled 3 (unlabeled lines allowed) | FCP; specify whether individual cubes remain; target selected | Σ₂^P-complete | [Kei Kimura (2020)](SOURCES.md#p20), §2.2; Prop. 3.1; Th. 4.2 (pp. 674–675) | S |
 | PUZ-H10 | Generalized Roma; grid with boxes of at most four cells | FCP; preset arrows in empty cells; target selected | Σ₂^P-complete | [Kevin Goergen, Henning Fernau, Esther Oest, Petra Wolf (2026)](SOURCES.md#p19), arXiv Th. 11; proceedings abstract | S |
 
 <a id="mst"></a>

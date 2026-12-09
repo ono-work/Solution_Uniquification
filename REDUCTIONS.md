@@ -30,7 +30,8 @@ Each row is a simultaneous restriction. Do not combine properties across rows. A
 | [Tatsuya Gima, Yasuaki Kobayashi, Hiraku Morimoto, Yota Otachi (2026, arXiv)](SOURCES.md#p8), Ths. 4.3–4.4 | Vertex Cover → selectable min s–t cut forcing / anti-forcing | Budget n+k; forcing construction starts with 4-regular VC | 4-regular SOURCE does not imply degree-4 OUTPUT |
 | [Tatsuya Gima, Yasuaki Kobayashi, Hiraku Morimoto, Yota Otachi (2026, arXiv)](SOURCES.md#p8), Lemma 1 | Weighted multigraph cuts → unweighted simple graph cuts | Cut correspondence; polynomial construction for polynomially bounded weights | Vertex-replacement cliques do not preserve planarity or bounded degree |
 | [Atsuki Nagao, Mei Sekiguchi (2026)](SOURCES.md#p7), Th. 4 | General FCP transfer | Parsimonious solution map AND coordinate alignment AND source hypotheses | Full theorem checked; verify its hypotheses for each new reduction |
-| [Kei Kimura, Takuya Kamehashi, Toshihiro Fujito (2018)](SOURCES.md#p18), Th. 5 | FCP positive 1-in-3 SAT → Picross 3D | Parsimonious reduction, same clue budget; clues fix whether cubes remain | Source is the paper's positive 1-in-3 SAT |
+| [Kei Kimura, Takuya Kamehashi, Toshihiro Fujito (2018)](SOURCES.md#p18), Th. 5 | FCP positive 1-in-3 SAT → FCP Picross 3D (height 4) | Solution bijection and same clue budget; clues fix whether individual cubes remain | Selectable completion |
+| [Kei Kimura (2020)](SOURCES.md#p20), Prop. 3.1 and Th. 4.2 | FCP positive 1-in-3 SAT → FCP Picross 3D (height 1) | Solution bijection and same clue budget; reverse clue map via variable gadgets | Selectable completion; input line labels 0, 1 or circled 3; unlabeled lines allowed |
 | [Kevin Goergen, Henning Fernau, Esther Oest, Petra Wolf (2026)](SOURCES.md#p19), arXiv Th. 11 | FCP Planar 3SAT → Roma | An arrow in a variable gadget represents the variable assignment; budget k is preserved | Clues are preset arrows in empty cells |
 
 ## Adding further subclasses

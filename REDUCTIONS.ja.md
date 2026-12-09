@@ -30,7 +30,8 @@
 | [Tatsuya Gima, Yasuaki Kobayashi, Hiraku Morimoto, Yota Otachi (2026, arXiv)](SOURCES.md#p8), Ths. 4.3–4.4 | Vertex Cover→目標選択min s–t cut forcing／anti-forcing | 予算n+k。forcing側は4正則VCからの構成 | 帰着元が4正則でも、帰着後が次数4とは限らない |
 | [Tatsuya Gima, Yasuaki Kobayashi, Hiraku Morimoto, Yota Otachi (2026, arXiv)](SOURCES.md#p8), Lemma 1 | 重み付き多重グラフcut→重みなし単純グラフcut | cutの対応。重みが多項式有界なら構成は多項式時間 | 頂点をクリークで置換するため平面性・次数制限は保存されない |
 | [Atsuki Nagao, Mei Sekiguchi (2026)](SOURCES.md#p7), Th. 4 | 一般のFCP移送 | 解のparsimonious対応に加え、座標整列と帰着元の仮定 | 正式な定理を確認済み。新しい帰着ごとに仮定を検証 |
-| [Kei Kimura, Takuya Kamehashi, Toshihiro Fujito (2018)](SOURCES.md#p18), Th. 5 | FCP positive 1-in-3 SAT → Picross 3D | 解の全単射と同じ指定予算。指定は立方体の残存状態 | 出発点は論文で用いるpositive 1-in-3 SAT |
+| [Kei Kimura, Takuya Kamehashi, Toshihiro Fujito (2018)](SOURCES.md#p18), Th. 5 | FCP positive 1-in-3 SAT → FCP Picross 3D（高さ4） | 解の全単射と同じ指定予算。指定は個々の立方体を残すか除くか | 完成形は目標選択 |
+| [Kei Kimura (2020)](SOURCES.md#p20), Prop. 3.1 and Th. 4.2 | FCP positive 1-in-3 SAT → FCP Picross 3D（高さ1） | 解の全単射と同じ指定予算。逆方向の指定の変換は変数ガジェット経由 | 完成形は目標選択。入力ラインの数値ラベルは0、1、丸付き3のみ（無表示も可） |
 | [Kevin Goergen, Henning Fernau, Esther Oest, Petra Wolf (2026)](SOURCES.md#p19), arXiv Th. 11 | FCP Planar 3SAT → Roma | 変数ガジェット内の矢印指定で予算kを保存 | Romaの空きマスへの矢印指定 |
 
 ## 今後の追加単位

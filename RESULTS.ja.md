@@ -154,7 +154,8 @@ forcingは目標マッチングの辺を含め、anti-forcingは目標外の辺�
 | PUZ-H6 | 位数が入力の部分Latin square | 追加のマス値を指定・目標完成形を選択 | Σ₂^P完全 | [Erik D. Demaine, Fermi Ma, Ariel Schvartzman, Erik Waingarten, Scott Aaronson (2018)](SOURCES.md#p4), Th. 13 | S |
 | PUZ-H7 | 一般化Minesweeperの整合性問題 | FCP・未確定マスに爆弾または周囲の爆弾数を表示 | Σ₂^P完全 | [Atsuki Nagao, Mei Sekiguchi (2026)](SOURCES.md#p7), Th. 6; Cor. 11 | S |
 | PUZ-H8 | 数値の手がかりを持つ長方形のFill-a-Pix盤面 | FCP・目標完成形を選択 | Σ₂^P完全 | [Yuta Higuchi, Kei Kimura (2019)](SOURCES.md#p17), abstract | A |
-| PUZ-H9 | 一般化Picross 3D・単位立方体からなる直方体 | FCP・個々の立方体を残すか除くか指定・目標完成形を選択 | Σ₂^P完全 | [Kei Kimura, Takuya Kamehashi, Toshihiro Fujito (2018)](SOURCES.md#p18), §2.2; Th. 5 | S |
+| PUZ-H9 | 一般化Picross 3D・困難性の構成は高さ4 | FCP・個々の立方体を残すか除くか指定・目標完成形を選択 | Σ₂^P完全 | [Kei Kimura, Takuya Kamehashi, Toshihiro Fujito (2018)](SOURCES.md#p18), §2.2; Prop. 2; Th. 5 | S |
+| PUZ-H11 | 一般化Picross 3D・高さ1・ラインの数値ラベルは0、1、丸付き3のみ（無表示も可） | FCP・個々の立方体を残すか除くか指定・目標完成形を選択 | Σ₂^P完全 | [Kei Kimura (2020)](SOURCES.md#p20), §2.2; Prop. 3.1; Th. 4.2 (pp. 674–675) | S |
 | PUZ-H10 | 一般化Roma・高々4マスの区画に分けられた格子盤面 | FCP・空きマスの矢印を指定・目標完成形を選択 | Σ₂^P完全 | [Kevin Goergen, Henning Fernau, Esther Oest, Petra Wolf (2026)](SOURCES.md#p19), arXiv Th. 11; proceedings abstract | S |
 
 <a id="mst"></a>

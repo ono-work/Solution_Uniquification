@@ -235,7 +235,9 @@ FUN 2018, LIPIcs 100, 25:1–25:13.
 
 - [Proceedings and full text](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FUN.2018.25)
 
-Checked / 確認: §2 and Theorem 5 (S). The hardness reduction is from the FCP of positive 1-in-3 SAT.
+Checked / 確認: §2.2, Proposition 2 and Theorem 5 (S). The input is a Picross 3D instance and a budget k. The clues fix at most k individual cubes to remain (1) or be removed (0), and the surviving completion is selectable. The original line constraints are part of the input. Theorem 5 gives membership in Σ₂^P and hardness from FCP positive 1-in-3 SAT with the same budget. The construction in Proposition 2 has height 4. See [Kei Kimura (2020)](SOURCES.md#p20) for the height-1 strengthening.
+
+入力は盤面と予算kです。既存のライン制約の下で、高々k個の立方体を残す（1）か除く（0）か指定し、完成形を一つに絞ります。完成形は目標選択です。定理5はΣ₂^P所属と困難性を示します。帰着元はFCP positive 1-in-3 SATで、予算はそのままです。命題2の構成は高さ4です。
 
 <a id="p19"></a>
 ## P19 — Roma
@@ -248,6 +250,19 @@ JCDCGGG 2022, revised proceedings LNCS 14364, 228–256, 2026 (first online 2025
 - [arXiv:2207.09439](https://arxiv.org/abs/2207.09439)
 
 Checked / 確認: arXiv Theorem 11 and its proof (S); the proceedings abstract confirms the same complexity class. The reduction uses FCP Planar 3SAT and fixes arrows in empty cells. The paper's square-board subexponential-time result concerns puzzle completion.
+
+<a id="p20"></a>
+## P20 — Picross 3D of height 1
+
+Kei Kimura.
+*Stronger Hardness Results on the Computational Complexity of Picross 3D.*
+IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences E103-A(4), 668–676, 2020.
+
+- [Publisher and abstract](https://doi.org/10.1587/transfun.2019EAP1101)
+
+Checked / 確認: §§2.1–2.2, Proposition 3.1 and Theorem 4.2 (pp. 674–675) (S). The theorem strengthens the height-4 result of [Kei Kimura, Takuya Kamehashi, Toshihiro Fujito (2018)](SOURCES.md#p18). At height 1, the input line labels are restricted to 0, 1 and circled 3 (three cubes in exactly two runs). Unlabeled lines are allowed. As in P18, the input is a board and budget k. An additional FCP clue fixes one cube to 0 (removed) or 1 (retained), and the unique surviving completion is selectable. Membership follows from Theorem 4.1 and polynomial-time verification of a completion. Hardness is a same-budget reduction from FCP positive 1-in-3 SAT, using the solution bijection of Proposition 3.1. The reverse direction translates cube clues via variable gadgets without increasing the number of clues.
+
+§§2.1–2.2、命題3.1、定理4.2（674–675頁）を本文で確認しました（S）。P18の高さ4を高さ1に強化し、入力盤面のラインの数値ラベルも0、1、丸付き3（残る3個がちょうど2連続区間をなす）に制限します。無表示のラインも許されます。入力は盤面と予算kで、追加指定はP18と同じく立方体を残す（1）か除く（0）かの固定です。完成形は目標選択です。Σ₂^P所属は完成形が多項式時間で検証できることと定理4.1から従います。困難性は命題3.1の解の全単射を用いたFCP positive 1-in-3 SATからの帰着で、予算kを保ちます。逆方向では立方体の指定を変数ガジェット経由で元の変数の指定に戻し、指定数を増やしません。
 
 ## Remaining leads / 今後確認する文献
 
